@@ -1,0 +1,6 @@
+{
+  "name": "Bruno.",
+  "description": "Interactive 3D fashion lookbook and shoppable studio runway experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
